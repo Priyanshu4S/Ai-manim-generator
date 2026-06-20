@@ -1,0 +1,9 @@
+.env
+
+__pycache__/
+
+media/Tex/
+media/texts/
+**/partial_movie_files/
+
+*.log
